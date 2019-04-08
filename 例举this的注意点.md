@@ -20,7 +20,7 @@ output：
 ### 2、对箭头函数进行bind/call/apply，无效！
 （reference：[What is `this`? The Inner Workings of JavaScript Objects](https://medium.com/javascript-scene/what-is-this-the-inner-workings-of-javascript-objects-d397bfa0708a)）
 ```js
-function returnThis(){return this};
+const returnThis = () => this;
 var boss1 = {name: 'boss1'}; 
 var boss1returnThis = returnThis.bind(boss1);
 var boss2 = {name: 'boss2'}; 
