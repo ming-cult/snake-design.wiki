@@ -17,7 +17,6 @@ output:
 {name: "boss1"}
 {name: "boss1"}
 ```
-![image](https://user-images.githubusercontent.com/8243326/55699450-85ecd700-59fd-11e9-9e56-acd056873923.png)
 
 ### 2、对箭头函数进行 `bind/call/apply`, 无效！
 （reference：[What is `this`? The Inner Workings of JavaScript Objects](https://medium.com/javascript-scene/what-is-this-the-inner-workings-of-javascript-objects-d397bfa0708a)）
@@ -36,7 +35,6 @@ Window
 Window
 Window
 ```
-![image](https://user-images.githubusercontent.com/8243326/55699441-7a99ab80-59fd-11e9-9633-21b4d678aeb8.png)
 
 ### 3、GetValue(lref)使得this变为全局
 （reference：[JavaScript深入之从ECMAScript规范解读this #7](https://github.com/mqyqingfeng/Blog/issues/7)）
