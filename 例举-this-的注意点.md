@@ -1,4 +1,5 @@
-### 1、bind之后再bind/call/apply，无效！
+### 1、bind 之后再进行 `bind/call/apply`, 无效!
+
 ```js
 function returnThis(){return this};
 var boss1 = {name: 'boss1'}; 
@@ -9,7 +10,8 @@ console.log(boss1returnThis.apply(boss2));
 console.log(boss1returnThis.call(boss2));
 ```
 
-output：
+output:
+
 ```
 {name: "boss1"}
 {name: "boss1"}
@@ -17,8 +19,9 @@ output：
 ```
 ![image](https://user-images.githubusercontent.com/8243326/55699450-85ecd700-59fd-11e9-9e56-acd056873923.png)
 
-### 2、对箭头函数进行bind/call/apply，无效！
+### 2、对箭头函数进行 `bind/call/apply`, 无效！
 （reference：[What is `this`? The Inner Workings of JavaScript Objects](https://medium.com/javascript-scene/what-is-this-the-inner-workings-of-javascript-objects-d397bfa0708a)）
+
 ```js
 const returnThis = () => {return this};
 var boss1 = {name: 'boss1'}; 
